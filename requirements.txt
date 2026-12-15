@@ -1,0 +1,14 @@
+torch==2.6.0
+playground==0.1.0
+rsl-rl-lib==4.0.1
+tensordict==0.9.1
+mujoco==3.5.0
+mujoco-mjx==3.5.0
+jax==0.6.2
+jaxlib==0.6.2
+numpy==2.2.6
+tensorboard==2.22.0
+imageio[ffmpeg]==2.39.0
+matplotlib
+torchvision==0.21.0
+brax==0.14.2
