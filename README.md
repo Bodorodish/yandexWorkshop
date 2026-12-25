@@ -160,5 +160,3 @@ bash run.sh status
   --checkpoint logs/tuning/combined/model_3000.pt \
   --seed 42 --episodes 10 --metrics logs/combined_replay.json
 ```
-
-Архив `results.zip` остаётся компактной сводкой без весов. Для передачи проекта с моделями используйте `PandaPickCube-code.zip`.
